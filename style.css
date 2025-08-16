@@ -1,0 +1,87 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Fredoka", sans-serif;
+}
+p {
+  font-family: "Roboto", sans-serif;
+}
+body{
+  color: white !important;
+}
+#header{
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  z-index: 2;
+  position: relative;
+}
+.logo img{
+  padding-top: 15px;
+width: 100px;
+}
+.hero-section {
+  background-image: url("./assets/main-hero-background-image.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  position: relative;
+  margin-top: -80px; /* Adjusted to account for header height */
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.644);
+  z-index: -1;
+}
+.hero-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.hero-container h2 {
+  font-size: 34px;
+  color: white;
+  text-align: center;
+  font-weight: 600;
+}
+.hero-container form {
+  display: flex;
+}
+input#location-search {
+    color: white;
+  background-color: black;
+    border-radius: 24px 0 0 24px;
+  width: 100% !important;
+  outline: 0;
+  border: 0;
+  padding: 15px;
+}
+button {
+  background: black;
+  outline: 0;
+  border: 0;
+  border-radius: 0 24px 24px 0;
+}
+.search-icon {
+  width: 22px;
+  padding: 10px;
+}

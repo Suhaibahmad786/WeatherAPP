@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Mozilla+Headline:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Mozilla+Headline:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Weather App</title>
+</head>
+
+<body>
+    <!-- Start Header -->
+     <header>
+        <div id="header">
+            <div class="logo">
+                <img src="./assets/weather logo.png" alt="">
+            </div>
+        </div>
+     </header>
+    <!-- End Header -->
+    <section id="main-hero" class="hero-section">
+        <div class="hero-container">
+            <h2>What Are You Looking For?</h2>
+            <!-- <form action=""> -->
+                <div style="display: flex;">
+                <input type="text" name="locationsearch" id="location-search" placeholder="Type to Searrch....">
+                <search>
+                    <button id="search-button" onclick="getWeather()">
+                        <img src="./assets/search-bar-search-icon.webp" alt="" class="search-icon">
+                    </button>
+                </search>
+            <!-- </form> -->
+            </div>
+              <div id="weather"></div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <!-- <script src="sc.js"></script> -->
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> -->
+</body>
+
+</html>
